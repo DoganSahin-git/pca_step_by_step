@@ -13,3 +13,7 @@ install dependencies
 ```
 pip install -r requirements.txt
 ```
+to run the application, set the "data" variable according to your needs
+```
+python3 pca.py
+```
