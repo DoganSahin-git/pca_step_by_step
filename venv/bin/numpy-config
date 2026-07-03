@@ -1,4 +1,4 @@
-#!/home/user/development/pca/venv/bin/python3
+#!/home/user/development/pca_step_by_step/venv/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys
